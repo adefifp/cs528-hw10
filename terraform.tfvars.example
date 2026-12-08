@@ -1,0 +1,7 @@
+project_id  = "your-project-id"
+region      = "us-central1"
+zone_a      = "us-central1-a"
+zone_b      = "us-central1-b"
+data_bucket = "your-hw2-bucket"
+sql_suffix  = "a1"
+db_password = "choose-a-long-random-password"

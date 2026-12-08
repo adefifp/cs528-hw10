@@ -162,7 +162,7 @@ def reject_unimplemented_methods():
     if request.method not in ALLOWED_METHODS:
         log_structured("ERROR", f"Unsupported HTTP method: {request.method}",
                        {"method": request.method, "path": request.path})
-        store_request(request.path, 501)
+        store_request(request.path.lstrip("/"), 501)
         return Response(f"Method {request.method} Not Implemented",
                         status=501, mimetype="text/html")
 
